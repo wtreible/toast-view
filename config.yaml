@@ -1,0 +1,69 @@
+# toastview configuration
+# Copy to ~/.config/toastview/config.yaml for a user-level override.
+# All keys are optional — omitted keys fall back to the values shown here.
+
+# ── Theme ──────────────────────────────────────────────────────────────────────
+# Load a color theme from colors/<name>.vim.
+# Any keys in the colors: section below override the theme on a per-key basis.
+# Remove or comment out this line to drive colors entirely from the colors: section.
+theme: gruvbox
+
+# ── Icons ──────────────────────────────────────────────────────────────────────
+# unicode  — symbols from standard monospace fonts (default, works everywhere)
+# nerd     — Nerd Font PUA glyphs (requires a Nerd Font terminal font)
+# ascii    — plain ASCII brackets like [/] [i] [c]
+icons: unicode
+
+# ── File browser behaviour ─────────────────────────────────────────────────────
+show_hidden: false   # show dotfiles by default (toggle live with the bound key)
+grid_cols: 0         # columns in the left pane; 0 = auto-fit to terminal width
+
+# ── Preview cache ──────────────────────────────────────────────────────────────
+cache:
+  max_entries: 40    # max number of previews held in the LRU cache
+  workers: 3         # background prefetch threads (images queued before text)
+
+# ── chafa (image preview) ──────────────────────────────────────────────────────
+chafa:
+  path: chafa        # path to the chafa binary, or just "chafa" to use PATH
+                     # Install: brew install chafa  /  apt install chafa
+
+# ── Colors ─────────────────────────────────────────────────────────────────────
+# Values here override the active theme on a per-key basis.
+# Uncomment individual lines to override, or remove the theme: line above to
+# drive all colors from this section exclusively.
+# Values: a color name (black red green yellow blue magenta cyan white)
+#         or an integer 0-255 for 256-color terminals (e.g. 208 for orange).
+colors:
+#  dir:       blue
+#  image:     magenta
+#  video:     red
+#  audio:     cyan
+#  code:      green
+#  data:      yellow
+#  text:      white
+#  archive:   208      # orange; falls back to red on 8-color terminals
+#  exec:      green
+#  default:   white
+#  header_fg: black    # header bar / status bar foreground
+#  header_bg: cyan     # header bar / status bar background
+#  border:    cyan     # pane divider and separator lines
+#  meta:      yellow   # metadata label/value text
+
+# ── Key bindings ───────────────────────────────────────────────────────────────
+# Each action maps to a list of keys.
+# Named special keys: up down left right sleft sright enter backspace home end esc
+#   sleft / sright = Shift+Left / Shift+Right
+# Single characters are written as one-char strings: 'q'  'j'  '.'
+keys:
+  quit:          ['q', 'Q', 'esc']
+  move_up:       ['up', 'k']           # move cursor up one row in the grid
+  move_down:     ['down', 'j']         # move cursor down one row in the grid
+  move_left:     ['left']              # move cursor one file to the left
+  move_right:    ['right']             # move cursor one file to the right
+  go_parent:     ['sleft', 'h', 'backspace']   # Shift+Left or vim h
+  enter:         ['sright', 'l', 'enter']      # Shift+Right or vim l
+  jump_top:      ['home', 'g']
+  jump_bottom:   ['end', 'G']
+  toggle_hidden: ['.']
+  filter:        ['f']          # enter file filter / fuzzy-find mode

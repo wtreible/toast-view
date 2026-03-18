@@ -1,0 +1,5 @@
+Line 1: plain text fixture
+Line 2: used to test text preview
+Line 3: tab	separated	values	here
+Line 4: a longer line that might need truncation in a narrow pane xxxxxxxxxxxxxxxxxxxxxxxxx
+Line 5: final line

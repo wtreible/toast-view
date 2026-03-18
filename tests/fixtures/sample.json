@@ -1,0 +1,11 @@
+{
+  "name": "toastview",
+  "version": "1.0.0",
+  "description": "Two-pane terminal file browser",
+  "tags": ["tui", "terminal", "files"],
+  "config": {
+    "nerd_icons": true,
+    "show_hidden": false,
+    "grid_cols": 0
+  }
+}

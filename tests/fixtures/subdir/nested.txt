@@ -1,0 +1,2 @@
+This file lives inside a subdirectory fixture.
+Used to verify nested directory listing in preview.
